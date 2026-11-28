@@ -1,13 +1,13 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=170&section=header&text=Abdul%20Azeez&fontColor=ffffff&fontSize=44&desc=Data%20Science%20%7C%20Machine%20Learning%20%7C%20NLP&descSize=18&descAlignY=68" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF9A3C,100:FF5E7E&height=200&section=header&text=Abdul%20Azeez&fontColor=ffffff&fontSize=48&fontAlignY=35&desc=Data%20Science%20%7C%20Machine%20Learning%20%7C%20NLP&descSize=18&descAlignY=55&animation=fadeIn" width="100%" />
 
 **MSc Data Science @ Northumbria University, Newcastle**
 Seeking a **Data Science Internship** (UK)
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-xi-seven-y3on86jam8.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdul-azeez-a07714271/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abdulazeez13012005@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-FF8C42?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-xi-seven-y3on86jam8.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-29B6F6?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdul-azeez-a07714271/)
+[![Email](https://img.shields.io/badge/Email-FF5E7E?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abdulazeez13012005@gmail.com)
 
 </div>
 
@@ -16,10 +16,10 @@ I build machine learning and NLP systems that work with unstructured data, from 
 
 ## 🛠️ Tech Stack
 <p>
-  <img src="https://skillicons.dev/icons?i=py,cpp,ts,pytorch,pandas,numpy,opencv,fastapi,flask,react,docker,postgres,git" />
+  <img src="https://skillicons.dev/icons?i=py,pytorch,sklearn,pandas,numpy,opencv,fastapi,flask,react,docker,postgres,git&theme=light" />
 </p>
 
-- **Languages:** Python · SQL · C++ · TypeScript
+- **Languages:** Python · SQL
 - **Data & ML:** Pandas · NumPy · Scikit-learn · PyTorch · NLP · Embeddings
 - **Vector DBs & Tools:** Pinecone · Qdrant · FastAPI · Flask · Docker · PostgreSQL
 
@@ -30,3 +30,22 @@ I build machine learning and NLP systems that work with unstructured data, from 
 | ⚖️ [**Legal Reference & Case Retrieval**](https://github.com/AbdulAzeez1312005/Ai-Based-Legal-Reference-and-Case-Retrieval-System) | RAG app over 2,685 pages of Indian law. Every answer cites the source file and page. | Python, Flask, React, Pinecone, Ollama |
 | 🧠 [**3D AI Face Studio**](https://github.com/AbdulAzeez1312005/ML-3d-face) | Turns one photo into a textured 3D head that speaks, using MediaPipe, OpenCV and a custom PyTorch model. | Python, PyTorch, OpenCV, Three.js |
 | 💬 [**NeurowellCA**](https://github.com/AbdulAzeez1312005/neurowell-ca) *(team)* | Mental health support platform. I owned backend API routing (83 routes, 10 modules) and Docker deployment. | FastAPI, PostgreSQL, Qdrant, Docker |
+
+## 🖼️ Project Demos
+
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <img src="demo/demo-ai-3d-face.png.jpeg" width="100%" /><br>
+      <b>🧠 3D AI Face Studio</b>
+    </td>
+    <td align="center" width="33%">
+      <img src="demo/demo-chat-response.jpg" width="100%" /><br>
+      <b>⚖️ Legal Retrieval with citations</b>
+    </td>
+    <td align="center" width="33%">
+      <img src="demo/demo_chat.jpeg" width="100%" /><br>
+      <b>💬 NeurowellCA chat</b>
+    </td>
+  </tr>
+</table>
