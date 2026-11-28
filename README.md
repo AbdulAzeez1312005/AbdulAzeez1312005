@@ -1,33 +1,34 @@
-# Hi, I'm Abdul Azeez 👋
+<div align="center">
 
-**MSc Data Science student @ Northumbria University, Newcastle** | Seeking a Data Science Internship
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=170&section=header&text=Abdul%20Azeez&fontColor=ffffff&fontSize=44&desc=Data%20Science%20%7C%20Machine%20Learning%20%7C%20NLP&descSize=18&descAlignY=68" width="100%" />
 
-I build machine learning and NLP systems that work with unstructured data, from retrieval over legal documents to 3D computer vision.
+**MSc Data Science @ Northumbria University, Newcastle**
+Seeking a **Data Science Internship** (UK)
 
-## 🛠️ Skills
-**Languages:** Python · SQL · C++ · TypeScript
-**Data & ML:** Pandas · NumPy · Scikit-learn · PyTorch · NLP · Embeddings · Vector Databases (Pinecone, Qdrant)
-**Tools:** FastAPI · Flask · Docker · PostgreSQL · Git
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdul-azeez-a07714271/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abdulazeez13012005@gmail.com)
+
+</div>
+
+## 👨‍💻 About
+I build machine learning and NLP systems that work with unstructured data, from retrieval over legal documents to 3D computer vision. I like projects where the result can be checked and traced, not just demoed.
+
+## 🛠️ Tech Stack
+<p>
+  <img src="https://skillicons.dev/icons?i=py,cpp,ts,pytorch,pandas,numpy,opencv,fastapi,flask,react,docker,postgres,git" />
+</p>
+
+- **Languages:** Python · SQL · C++ · TypeScript
+- **Data & ML:** Pandas · NumPy · Scikit-learn · PyTorch · NLP · Embeddings
+- **Vector DBs & Tools:** Pinecone · Qdrant · FastAPI · Flask · Docker · PostgreSQL
 
 ## 🚀 Featured Projects
 
-### ⚖️ AI-Based Legal Reference and Case Retrieval
-A RAG app over 2,685 pages of Indian law (18 PDFs). Answers cite the source file and page.
-`Python` `Flask` `React` `Pinecone` `Sentence Transformers` `Ollama`
-👉 [View repo](https://github.com/AbdulAzeez1312005/Ai-Based-Legal-Reference-and-Case-Retrieval-System)
+| Project | What it does | Stack |
+|---|---|---|
+| ⚖️ [**Legal Reference & Case Retrieval**](https://github.com/AbdulAzeez1312005/Ai-Based-Legal-Reference-and-Case-Retrieval-System) | RAG app over 2,685 pages of Indian law. Every answer cites the source file and page. | Python, Flask, React, Pinecone, Ollama |
+| 🧠 [**3D AI Face Studio**](https://github.com/AbdulAzeez1312005/ML-3d-face) | Turns one photo into a textured 3D head that speaks, using MediaPipe, OpenCV and a custom PyTorch model. | Python, PyTorch, OpenCV, Three.js |
+| 💬 [**NeurowellCA**](https://github.com/AbdulAzeez1312005/neurowell-ca) *(team)* | Mental health support platform. I owned backend API routing (83 routes, 10 modules) and Docker deployment. | FastAPI, PostgreSQL, Qdrant, Docker |
 
-### 🧠 3D AI Face Studio
-Turns a single photo into a textured 3D head that speaks, using MediaPipe, OpenCV and a custom PyTorch model.
-`Python` `MediaPipe` `OpenCV` `PyTorch` `Three.js`
-👉 [View repo](https://github.com/AbdulAzeez1312005/ML-3d-face)
-
-### 💬 NeurowellCA (team project)
-Mental health support platform. I owned backend API routing (83 route handlers, 10 modules) and Docker deployment.
-`FastAPI` `PostgreSQL` `Qdrant` `Docker`
-👉 [View repo](https://github.com/AbdulAzeez1312005/neurowell-ca)
-
-## 📚 Currently
+## 🎯 Currently
 Building a labelled test set to measure retrieval accuracy in my legal RAG project.
-
-## 📫 Connect
-[LinkedIn](https://www.linkedin.com/in/abdul-azeez-a07714271/) · [Email](mailto:abdulazeez13012005@gmail.com)
