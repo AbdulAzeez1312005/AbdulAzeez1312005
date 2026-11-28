@@ -1,14 +1,14 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:0F766E&height=200&section=header&text=Abdul%20Azeez&fontColor=ffffff&fontSize=48&fontAlignY=35&desc=Data%20Science%20%7C%20Machine%20Learning%20%7C%20NLP&descSize=18&descAlignY=55&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:0A1F44,100:1D4ED8&height=200&section=header&text=Abdul%20Azeez&fontColor=ffffff&fontSize=48&fontAlignY=35&desc=Data%20Science%20%7C%20Machine%20Learning%20%7C%20NLP&descSize=18&descAlignY=55&animation=fadeIn" width="100%" />
 
 **MSc Data Science @ Northumbria University, Newcastle**
 
-<img src="https://img.shields.io/badge/Seeking-Data%20Science%20Internship%20%28UK%29-15803D?style=for-the-badge&labelColor=0F172A" alt="Seeking a Data Science Internship (UK)" />
+<img src="https://img.shields.io/badge/Seeking-Data%20Science%20Internship%20%28UK%29-1D4ED8?style=for-the-badge&labelColor=000000" alt="Seeking a Data Science Internship (UK)" />
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-0F766E?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-xi-seven-y3on86jam8.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdul-azeez-a07714271/)
-[![Email](https://img.shields.io/badge/Email-1E3A8A?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abdulazeez13012005@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=3B82F6)](https://portfolio-xi-seven-y3on86jam8.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=3B82F6)](https://www.linkedin.com/in/abdul-azeez-a07714271/)
+[![Email](https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=3B82F6)](mailto:abdulazeez13012005@gmail.com)
 
 </div>
 
@@ -50,3 +50,9 @@ I build machine learning and NLP systems that work with unstructured data, from 
     </td>
   </tr>
 </table>
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:0A1F44,100:1D4ED8&height=100&section=footer" width="100%" />
+
+</div>
