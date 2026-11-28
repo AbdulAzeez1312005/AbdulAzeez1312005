@@ -5,6 +5,7 @@
 **MSc Data Science @ Northumbria University, Newcastle**
 Seeking a **Data Science Internship** (UK)
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-xi-seven-y3on86jam8.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdul-azeez-a07714271/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abdulazeez13012005@gmail.com)
 
@@ -29,6 +30,3 @@ I build machine learning and NLP systems that work with unstructured data, from 
 | ⚖️ [**Legal Reference & Case Retrieval**](https://github.com/AbdulAzeez1312005/Ai-Based-Legal-Reference-and-Case-Retrieval-System) | RAG app over 2,685 pages of Indian law. Every answer cites the source file and page. | Python, Flask, React, Pinecone, Ollama |
 | 🧠 [**3D AI Face Studio**](https://github.com/AbdulAzeez1312005/ML-3d-face) | Turns one photo into a textured 3D head that speaks, using MediaPipe, OpenCV and a custom PyTorch model. | Python, PyTorch, OpenCV, Three.js |
 | 💬 [**NeurowellCA**](https://github.com/AbdulAzeez1312005/neurowell-ca) *(team)* | Mental health support platform. I owned backend API routing (83 routes, 10 modules) and Docker deployment. | FastAPI, PostgreSQL, Qdrant, Docker |
-
-## 🎯 Currently
-Building a labelled test set to measure retrieval accuracy in my legal RAG project.
