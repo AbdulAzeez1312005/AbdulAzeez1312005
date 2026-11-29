@@ -8,7 +8,7 @@
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=3B82F6)](https://portfolio-xi-seven-y3on86jam8.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=3B82F6)](https://www.linkedin.com/in/abdul-azeez-a07714271/)
-[![Email](https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=3B82F6)](mailto:abdulazeez13012005@gmail.com)
+[![Email](https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=3B82F6)](abdulazeez13012005@gmail.com)
 
 </div>
 
