@@ -10,7 +10,6 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=3B82F6)](https://www.linkedin.com/in/abdul-azeez-a07714271/)
 [![Email](https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=3B82F6)](mailto:abdulazeez13012005@gmail.com)
 
-📧 abdulazeez13012005@gmail.com
 
 </div>
 
