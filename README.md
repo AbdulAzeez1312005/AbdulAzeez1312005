@@ -8,7 +8,9 @@
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=3B82F6)](https://portfolio-xi-seven-y3on86jam8.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=3B82F6)](https://www.linkedin.com/in/abdul-azeez-a07714271/)
-[![Email](https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=3B82F6)](abdulazeez13012005@gmail.com)
+[![Email](https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=3B82F6)](mailto:abdulazeez13012005@gmail.com)
+
+📧 abdulazeez13012005@gmail.com
 
 </div>
 
@@ -17,11 +19,11 @@ I build machine learning and NLP projects that work with unstructured data, from
 
 ## 🛠️ Tech Stack
 <p>
-  <img src="https://skillicons.dev/icons?i=py,pytorch,sklearn,pandas,numpy,opencv,fastapi,flask,react,docker,postgres,git&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=py,pytorch,tensorflow,sklearn,pandas,numpy,opencv,fastapi,flask,react,docker,postgres,git&theme=dark" />
 </p>
 
 - **Languages:** Python · SQL
-- **Data & ML:** Pandas · NumPy · Scikit-learn · PyTorch · NLP · Embeddings
+- **Data & ML:** Pandas · NumPy · Scikit-learn · PyTorch · TensorFlow/Keras · NLP · Embeddings
 - **Vector DBs & Tools:** Pinecone · Qdrant · FastAPI · Flask · Docker · PostgreSQL
 
 ## 🚀 Featured Projects
@@ -30,21 +32,29 @@ I build machine learning and NLP projects that work with unstructured data, from
 |---|---|---|
 | ⚖️ [**Legal Reference & Case Retrieval**](https://github.com/AbdulAzeez1312005/Ai-Based-Legal-Reference-and-Case-Retrieval-System) | RAG app over 2,685 pages of Indian law. Every answer cites the source file and page. | Python, Flask, React, Pinecone, Ollama |
 | 🧠 [**3D AI Face Studio**](https://github.com/AbdulAzeez1312005/ML-3d-face) | Turns one photo into a textured 3D head that speaks, using MediaPipe, OpenCV and a custom PyTorch model. | Python, PyTorch, OpenCV, Three.js |
-| 💬 [**NeurowellCA**](https://github.com/AbdulAzeez1312005/neurowell-ca) *(team)* | Mental health support platform. I owned backend API routing (83 routes, 10 modules) and Docker deployment. | FastAPI, PostgreSQL, Qdrant, Docker |
+| 🎮 [**Connect 4 AI Duel**](https://github.com/AbdulAzeez1312005/connect4-ai-duel) | Logistic Regression model trained on game data to score board positions and help a Minimax AI choose moves. | Python, scikit-learn, pandas, NumPy, Flask |
+| 🌸 [**Flower Image Classification**](https://github.com/AbdulAzeez1312005/aicte-virtual-internship-flower-prediction) | Custom CNN classifying 3,670 flower images across 5 classes: 79.9% training and 71.5% validation accuracy. | Python, TensorFlow, Keras |
+| 💬 [**NeurowellCA**](https://github.com/AbdulAzeez1312005/neurowell-ca) *(team)* | Mental health support platform. I owned backend API routing (83 routes, 10 modules) and the Docker Compose setup. | FastAPI, PostgreSQL, Qdrant, Docker |
 
 ## 🖼️ Project Demos
 
 <table>
   <tr>
-    <td align="center" width="33%">
+    <td align="center" width="50%">
       <img src="demo/demo-ai-3d-face.png.jpeg" width="100%" /><br>
       <b>🧠 3D AI Face Studio</b>
     </td>
-    <td align="center" width="33%">
+    <td align="center" width="50%">
       <img src="demo/demo-chat-response.jpg" width="100%" /><br>
       <b>⚖️ Legal Retrieval with citations</b>
     </td>
-    <td align="center" width="33%">
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="https://raw.githubusercontent.com/AbdulAzeez1312005/connect4-ai-duel/main/demo/connet4-demo-interface.jpg" width="100%" /><br>
+      <b>🎮 Connect 4 AI Duel</b>
+    </td>
+    <td align="center" width="50%">
       <img src="demo/demo_chat.jpeg" width="100%" /><br>
       <b>💬 NeurowellCA chat</b>
     </td>
