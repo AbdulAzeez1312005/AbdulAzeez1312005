@@ -13,7 +13,7 @@
 </div>
 
 ## 👨‍💻 About
-I build machine learning and NLP systems that work with unstructured data, from retrieval over legal documents to 3D computer vision. I like projects where the result can be checked and traced, not just demoed.
+I build machine learning and NLP projects that work with unstructured data, from retrieval over legal documents to 3D computer vision. I like work where the results can be checked and traced, such as answers that cite their source page.
 
 ## 🛠️ Tech Stack
 <p>
